@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SK Samrat | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-indigo-600">SK Samrat</h1>
+      <div class="hidden md:flex space-x-8 text-lg">
+        <a href="#about" class="hover:text-indigo-600 transition">About</a>
+        <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+        <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
+        <a href="#education" class="hover:text-indigo-600 transition">Education</a>
+        <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg text-white min-h-screen flex items-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-5xl md:text-6xl font-bold leading-tight mb-4">
+          Hi, I'm <span class="text-yellow-300">SK Samrat</span>
+        </h2>
+        <p class="text-2xl mb-6">Aspiring Full Stack Developer</p>
+        <p class="text-lg mb-8 max-w-lg">
+          B.Tech CSE student building scalable MERN stack applications with clean architecture and modern tools.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#projects" class="bg-white text-indigo-700 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition">
+            View Projects
+          </a>
+          <a href="CV.pdf" 
+             target="_blank" 
+             class="bg-indigo-700 text-white px-8 py-4 rounded-full font-semibold hover:bg-indigo-800 transition flex items-center gap-2">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="https://github.com/ShaikhSamrat" target="_blank" class="border-2 border-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition">
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <img src="assets/images/profile.png" alt="SK Samrat" class="w-80 h-80 rounded-3xl object-cover shadow-2xl border-4 border-white/30">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">About Me</h2>
+      <div class="max-w-3xl mx-auto text-center text-lg leading-relaxed">
+        <p>
+          I'm a B.Tech CSE student (Class of 2027) at Techno India University with hands-on experience 
+          in building and deploying full-stack MERN applications. Passionate about creating scalable web 
+          solutions with clean code and excellent user experience.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">JavaScript</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">React.js</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">Node.js</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">Express.js</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">MongoDB</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">HTML & CSS</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">Bootstrap</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">REST APIs</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">Git & GitHub</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">MVC Architecture</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">Passport.js</div>
+        <div class="bg-white p-6 rounded-2xl shadow text-center font-medium">DSA & OOP</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Featured Projects</h2>
+      
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- Wanderlust -->
+        <div class="border border-gray-200 rounded-3xl overflow-hidden hover:shadow-2xl transition group">
+          <img src="assets/images/wanderlust.png" 
+               alt="Wanderlust" 
+               class="w-full h-56 object-cover">
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-3">Wanderlust - Vacation Rental Platform</h3>
+            <p class="text-gray-600 mb-4">
+              Full-stack vacation rental web app with real-time maps, authentication, and cloud storage.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">Node.js</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">Express.js</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">MongoDB</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">EJS</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">Passport.js</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">Cloudinary</span>
+            </div>
+            <a href="https://wanderlust-ebqt.onrender.com/listings" 
+               target="_blank" 
+               class="text-indigo-600 font-medium flex items-center gap-2 hover:gap-3 transition">
+              View Live Project <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- NewsSnap -->
+        <div class="border border-gray-200 rounded-3xl overflow-hidden hover:shadow-2xl transition group">
+          <img src="assets/images/newssnap.png" 
+               alt="NewsSnap" 
+               class="w-full h-56 object-cover">
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-3">NewsSnap - News Aggregator</h3>
+            <p class="text-gray-600 mb-4">
+              Real-time news aggregator with bookmarking, search, and clean responsive UI.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">React.js</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">Node.js</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">MongoDB</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">GNews API</span>
+              <span class="text-xs bg-gray-100 px-3 py-1 rounded-full">Axios</span>
+            </div>
+            <a href="https://newssnap-frontend.onrender.com/" 
+               target="_blank" 
+               class="text-indigo-600 font-medium flex items-center gap-2 hover:gap-3 transition">
+              View Live Project <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Education</h2>
+      <div class="max-w-2xl mx-auto bg-white p-8 rounded-3xl shadow">
+        <div class="mb-8">
+          <h3 class="font-bold text-xl">B.Tech in Computer Science & Engineering</h3>
+          <p class="text-indigo-600">Techno India University, Kolkata</p>
+          <p class="text-sm text-gray-500">2023 — 2027 (Expected) | CGPA: 8.25/10.0</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-xl">Higher Secondary (PCM)</h3>
+          <p class="text-indigo-600">Lyceum English Medium School, Howrah</p>
+          <p class="text-sm text-gray-500">ICS Board (2023) — 83%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Let's Connect</h2>
+      <p class="text-xl mb-8">Open to opportunities and collaborations</p>
+      
+      <div class="flex flex-wrap justify-center gap-6 text-2xl mb-10">
+        <a href="mailto:786samraj@gmail.com" class="hover:text-indigo-400 transition"><i class="fas fa-envelope"></i></a>
+        <a href="https://linkedin.com/in/sk-samrat-6930a1366" target="_blank" class="hover:text-indigo-400 transition"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/ShaikhSamrat" target="_blank" class="hover:text-indigo-400 transition"><i class="fab fa-github"></i></a>
+        <a href="tel:+917439153959" class="hover:text-indigo-400 transition"><i class="fas fa-phone"></i></a>
+      </div>
+
+      <a href="CV.pdf" 
+         target="_blank" 
+         class="inline-block bg-indigo-600 hover:bg-indigo-700 px-10 py-4 rounded-full text-lg font-semibold transition mb-6">
+        <i class="fas fa-download"></i> Download Resume
+      </a>
+    </div>
+  </section>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
